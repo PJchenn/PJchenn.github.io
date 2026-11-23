@@ -19,7 +19,7 @@ redirect_from:
 
 # 🪐 About me
 
-I am a second-year Ph.D. candidate in the School of Automation at [Southeast University (SEU)](https://www.seu.edu.cn/), under the supervision of [Prof. Dan Niu](https://automation.seu.edu.cn/nd/list.htm). Prior to this, I obtained my M.Eng. degree in Electronic Information from [SEU](https://www.seu.edu.cn/) supervised by [Prof. Qi Li](https://automation.seu.edu.cn/lq3/list.htm). Currently, I am a visiting Ph.D. candidate at [Eastern Institute of Technology, Ningbo (EIT)](https://www.eitech.edu.cn/), advised by [Prof. Lei He (IEEE Fellow)](https://scholar.google.com/citations?user=n_N-PJkAAAAJ&hl=zh-CN), with additional guidance from [Assoc. Prof. Wei W. Xing](http://wxing.me/).
+I am a thrid-year Ph.D. candidate in the School of Automation at [Southeast University (SEU)](https://www.seu.edu.cn/), under the supervision of [Prof. Dan Niu](https://automation.seu.edu.cn/nd/list.htm). Prior to this, I obtained my M.Eng. degree in Electronic Information from [SEU](https://www.seu.edu.cn/) supervised by [Prof. Qi Li](https://automation.seu.edu.cn/lq3/list.htm). I also had been a visiting Ph.D. candidate at [Eastern Institute of Technology, Ningbo (EIT)](https://www.eitech.edu.cn/), advised by [Prof. Lei He (IEEE Fellow)](https://scholar.google.com/citations?user=n_N-PJkAAAAJ&hl=zh-CN), with additional guidance from [Assoc. Prof. Wei W. Xing](http://wxing.me/).
 
 
 
@@ -60,6 +60,7 @@ I am a second-year Ph.D. candidate in the School of Automation at [Southeast Uni
 <span class='anchor' id='-news'></span>
 
 # 🔥 News
+- *2026.11*: &nbsp;🎉 One paper about Model Order Reduction (Target-driven MOR) has been accepted by DATE 2027!
 - *2026.07*: &nbsp;🎉 One paper about Chiplet Thermal Simulaition (High-resolution Thermal) has been accepted by TCAD 2026!
 - *2026.04*: &nbsp;🎉 Earned a spot in the DAC Young Fellow Program of the 63rd DAC!
 - *2026.02*: &nbsp;🎉 One paper about Chiplet Thermal Simulaition (Reduced Thermal Model) has been accepted by DAC 2026!
@@ -73,7 +74,9 @@ I am a second-year Ph.D. candidate in the School of Automation at [Southeast Uni
 
 ## Conference Paper 👇
 
-- [C3] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">DAC 2026</span> [LegoTherm: Modular and Reusable Thermal Model for Chiplet-based Heterogeneous Integration](https://dac.com/2026/accepted-paper-ids), **<u>Pengju Chen</u>**, Dan Niu, Depeng Xie, Gang Wang, Chen Wu, Wei W. Xing and Lei He. 2026 63rd ACM/IEEE Design Automation Conference (DAC), Long Beach, United States, 2026.
+- [C4] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">DATE 2027</span> [Less is More: Target-driven Model Order Reduction for Large RLC Power Grids with Massive Inputs](https://date27.date-conference.com/), **<u>Pengju Chen</u>**, Zhaocheng Zhang, Dan Niu and Wei W. Xing. 2027 Design, Automation & Test in Europe Conference (DATE), Dresden, Germany, 2027.
+
+- [C3] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">DAC 2026</span> [LegoTherm: Modular and Reusable Thermal Model for Chiplet-based Heterogeneous Integration](https://dl.acm.org/doi/10.1145/3770743.3803910), **<u>Pengju Chen</u>**, Dan Niu, Depeng Xie, Gang Wang, Chen Wu, Wei W. Xing and Lei He. 2026 63rd ACM/IEEE Design Automation Conference (DAC), Long Beach, United States, 2026.
 
 - [C2] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">DAC 2025</span> [NeuralMesh: Neural Network for FEM Mesh Generation in 2.5D/3D Chiplet Thermal Simulation](https://ieeexplore.ieee.org/abstract/document/11132601), **<u>Pengju Chen</u>**, Dan Niu, Dekang Zhang, Wenhao Wang, Depeng Xie, Zhou Jin, Wei W. Xing and Lei He. 2025 62nd ACM/IEEE Design Automation Conference (DAC), San Francisco, United States, 2025.
 
@@ -108,7 +111,7 @@ I am a second-year Ph.D. candidate in the School of Automation at [Southeast Uni
 <span class='anchor' id='-experiences'></span>
 
 # 📖 Experiences
-- *2025.07 - 2026.07(now)*, Visiting Ph.D. Candidate at Eastern Institute of Technology, Ningbo (EIT), advised by [Prof. Lei He (IEEE Fellow)](http://eda.ee.ucla.edu/people/faculty.html).
+- *2025.07 - 2026.07*, Visiting Ph.D. Candidate at Eastern Institute of Technology, Ningbo (EIT), advised by [Prof. Lei He (IEEE Fellow)](http://eda.ee.ucla.edu/people/faculty.html).
 <!-- - *2024.07 - 2025.06*, InterLorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.  -->
 
 <!-- # 💬 Invited Talks

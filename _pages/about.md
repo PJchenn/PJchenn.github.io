@@ -60,6 +60,7 @@ I am a thrid-year Ph.D. candidate in the School of Automation at [Southeast Univ
 <span class='anchor' id='-news'></span>
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉 One paper about Chiplet Thermal Simulaition (Patch-wise Thermal Prediction) has been accepted by TCPMT 2027!
 - *2026.11*: &nbsp;🎉 One paper about Model Order Reduction (Target-driven MOR) has been accepted by DATE 2027!
 - *2026.07*: &nbsp;🎉 One paper about Chiplet Thermal Simulaition (High-resolution Thermal) has been accepted by TCAD 2026!
 - *2026.04*: &nbsp;🎉 Earned a spot in the DAC Young Fellow Program of the 63rd DAC!
@@ -83,6 +84,8 @@ I am a thrid-year Ph.D. candidate in the School of Automation at [Southeast Univ
 - [C1] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">DATE 2024</span> [TSA-TICER: A Two-Stage TICER Acceleration Framework for Model Order Reduction](https://ieeexplore.ieee.org/abstract/document/10546520), **<u>Pengju Chen</u>**, Dan Niu, Zhou Jin, Changyin Sun, Qi Li and Hao Yan. 2024 Design, Automation & Test in Europe Conference (DATE), Valencia, Spain, 2024.
 
 ## Journal Paper 👇
+
+- [J2] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">TCPMT 2027</span> [JigsawTherm: From Local Patches to Global Thermal Field for 2.5D/3D Chiplet-based Heterogeneous Integrations](https://ieeexplore.ieee.org/document/11841835), **<u>Pengju Chen</u>**, Dan Niu, Zhaocheng Zhang, Wei W. Xing and Lei He. IEEE Transactions on Components, Packaging and Manufacturing Technology (TCPMT), 2027.
 
 - [J1] <span style="background-color:rgb(0, 96, 193); color: #ffffff; padding: 1px 6px; border-radius: 3px; font-weight: bold;">TCAD 2026</span> [H<sup>2</sup>-Thermal: High-Resolution Thermal Simulation for Chiplet-based Heterogeneous Integration via Adaptive Hierarchical Modeling](https://ieeexplore.ieee.org/document/11611218), **<u>Pengju Chen</u>**, Depeng Xie, Dan Niu, Gang Wang, Wenhao Wang, Wei W. Xing and Lei He. IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD), 2026.
 
